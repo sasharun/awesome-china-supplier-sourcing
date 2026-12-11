@@ -1,6 +1,6 @@
 # 找中国供应商与工厂核验资源大全 | Awesome China Supplier Sourcing & Verification
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg) [![Stars](https://img.shields.io/github/stars/sasharun/awesome-china-supplier-sourcing?style=social)](https://github.com/sasharun/awesome-china-supplier-sourcing) ![Last update](https://img.shields.io/badge/last%20update-2026--07-blue.svg)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg) [![Stars](https://img.shields.io/github/stars/sasharun/awesome-china-supplier-sourcing?style=social)](https://github.com/sasharun/awesome-china-supplier-sourcing) ![Last update](https://img.shields.io/badge/last%20update-2026--12-blue.svg)
 
 > 一份写给海外买家、进口商和帮客户找货的外贸 SOHO 的实操清单：怎么找中国供应商、怎么分辨工厂和贸易商、怎么验厂、怎么核实一家中国工厂到底靠不靠谱。从 B2B 平台、企业工商信用查询、海关贸易数据、第三方验厂机构，到展会踩点、询盘沟通、付款安全和真实踩坑案例，把"找中国工厂"到"敢给这家供应商打钱"整条链路要用到的工具和渠道整理成清单，**长期更新**。
 
@@ -8,9 +8,7 @@
 
 ## 📮 关于
 
-我是 **Gavin**，**模酷科技（ModalCube）** 主理人，日常做的是外贸独立站 / 询盘站 / 工厂官网建设（Next.js / WordPress），客户几乎全是中国工厂，所以这些年天天在跟工厂主、贸易商、验厂机构打交道——见过工厂嫌官网上认证放太多"露怯"的，也见过贸易商直接把别人车间照片拿去当自己工厂用的。这份清单是反过来站在"买家怎么核实这家供应商"的角度整理的，算是长期在供应链两头跑攒下来的一点经验，不是纸上谈兵。
-
-> 📧 xqi@live.com　💬 微信 gav1nq　🌐 https://modalcube.com
+我是 **Gavin**，**模酷科技（ModalCube）** 主理人，日常做外贸独立站 / 工厂官网，客户多是中国工厂，平时会接触工厂主和验厂这一环。这份清单是反过来站在"买家怎么核实这家供应商"的角度整理的。想直接联系我，见[文末](#-需要找人帮忙)。
 
 ---
 
@@ -72,8 +70,8 @@
 - [邓白氏 D&B](https://www.dnb.com) — 国际通用的信用评级体系，出 DUNS 编号，海外总部审批供应商、走正规风控流程时认这个，比天眼查/企查查更"国际化"但收费。
 - [中国裁判文书网](https://wenshu.court.gov.cn) — 最高法官方的裁判文书公开平台，搜公司名能看到有没有合同纠纷、被起诉过什么案子，很多人不知道这个免费官方库。
 - [全国法院被执行人信息查询网](https://zxgk.court.gov.cn) — 查对方公司或法定代表人是不是"失信被执行人"（老赖），比单纯看工商信息更深一层。
-- [阿里巴巴金品诚企 / Verified Supplier](https://seller.alibaba.com/tw-new/lp/verified-supplier) — Alibaba 国际站自己的高阶认证体系，联合 SGS/TÜV/Intertek 做实地核验后打"Verified"标签，是平台自证不是独立第三方，参考但别全信。
-- [FactoryBase](https://factorybase.ai) — 中国工厂免费核验档案库，一家工厂一页，聚合工商、认证、产品与出口信息，可按品类查厂，档案对 Google 和 ChatGPT / Claude 等 AI 搜索可见；走"基础信息免费、只为更深的核验付费"的路子。
+- [阿里巴巴国际站 Verified Supplier](https://seller.alibaba.com/verified-supplier) — Alibaba 国际站的会员层级，由 SGS、TÜV Rheinland 等第三方机构做实地核验并出评估报告供买家查看；它是平台上的付费会员体系，报告说明的是检查员当时看到了什么，不等于质量担保，参考但别全信。
+- [FactoryBase](https://factorybase.ai) — 中国出口工厂档案库，买家可免费查，一家工厂一页，可按品类找厂；档案不是工厂自行提交的，工厂付费可做核验认证。⚠️ 这是模酷自家做的项目，利益相关，请和其他渠道交叉验证。
 
 ## 🚢 海关与贸易数据
 
@@ -109,7 +107,7 @@
 线下摊位是花钱租的，租摊位的不一定是工厂本人，展会认识只是拿到联系方式和第一印象，回去照样要核实一遍。
 
 - [广交会 Canton Fair](https://www.cantonfair.org.cn) — 中国规模最大的综合性外贸展会，一年两届，几乎所有行业都能在这里找到供应商，是大部分买家第一次来中国找厂的落脚点。
-- [华交会 East China Fair](https://www.ecf.org.cn) — 每年 3 月在上海办，聚焦服装、家纺、家居用品和跨境电商类目，规模比广交会小但更聚焦。
+- [华交会 East China Fair](https://www.ecf.org.cn) — 官网写明每年 3 月 1–4 日在上海举办，聚焦服装、家纺、家居用品和跨境电商类目，规模比广交会小但更聚焦。
 - [香港贸发局 HKTDC](https://www.hktdc.com) — 常年在香港办各类专业展（电子展、礼品展、家具展等），很多华南工厂优先选香港展会对接海外买家，比内地展会更国际化。
 
 ## 💬 询盘沟通与打样
@@ -198,6 +196,7 @@ D&B 面向国际信用体系，出 DUNS 编号和国际通行格式的信用报�
 - [外贸 Google SEO 与询盘获客资源大全](https://github.com/sasharun/awesome-waimao-seo)
 - [外贸开发客户与获客渠道资源大全](https://github.com/lowlp86/awesome-waimao-kaifa-kehu)
 - [外贸独立站资源大全](https://github.com/sasharun/awesome-waimao-dulizhan)
+- [中国供应商核验资源清单（sasharun）](https://github.com/sasharun/awesome-china-supplier-verification)
 
 ---
 
@@ -225,10 +224,16 @@ D&B 面向国际信用体系，出 DUNS 编号和国际通行格式的信用报�
 
 ---
 
-### 需要核实一家中国供应商，或者想聊聊怎么找厂？
+## 🙋 需要找人帮忙？
 
-我不做代采购/验厂中介，但常年跟工厂打交道，遇到判断不了的情况欢迎来问一嘴，能帮上就帮。
+核实供应商的活儿我不接（不做代采购、验厂中介）。如果你是**中国工厂**，想让海外买家在 Google 上搜得到、查得到你，模酷可以做官网这一块，价格公开（以[价格页](https://modalcube.com/jiage?utm_source=github&utm_medium=readme&utm_campaign=awesome-china-supplier-sourcing)为准，2026-12 核对）：
 
-> 📧 xqi@live.com　💬 微信 gav1nq　🌐 https://modalcube.com
+| 服务 | 价格 / 周期 |
+|---|---|
+| 标准外贸站（英文询盘站，源码归你，含第一年 FactoryBase Verified 核验） | 15,000 元含税，交齐资料后约 4 周上线 |
+| 老站技术整改（收录、速度、robots、sitemap，不重建） | 3,800 元 |
+| 谷歌 SEO 基础（月报，可随时停） | 2,000 元/月 |
+
+> 先免费用：[查自己网站的谷歌排名](https://modalcube.com/check?utm_source=github&utm_medium=readme&utm_campaign=awesome-china-supplier-sourcing)。联系：[提交项目询单](https://modalcube.com/contact?utm_source=github&utm_medium=readme&utm_campaign=awesome-china-supplier-sourcing) · 📧 qigaoxin@modalcube.com · 💬 微信 gav1nq
 
 觉得这份清单有用的话欢迎 Star ⭐，也欢迎转给正在做进口采购的朋友。
